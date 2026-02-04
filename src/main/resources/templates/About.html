@@ -1,0 +1,25 @@
+<!doctype html>
+<html lang="en" xmlns:th="http://www.thymeleaf.org">
+  <head>
+    <meta charset="UTF-8" />
+    <title>About Page</title>
+    <div th:insert="fragments/base :: assetsHead"></div>
+  </head>
+  <body>
+    <nav th:replace="fragments/navbar :: navbar"></nav>
+    <div class="about-container text-center">
+      <div class="opacity-maker">
+        <div class="about-card">
+          <h1>Tekken Reborn</h1>
+          <p>
+            Compete and clash with countless fighters around the world and
+            become the world's strongest fighter..! Reborn amongst the best and
+            reign at top of the Tekken world!
+          </p>
+        </div>
+      </div>
+    </div>
+
+    <div th:insert="fragments/base :: assetsScripts"></div>
+  </body>
+</html>
